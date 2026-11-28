@@ -2,9 +2,11 @@
 
 <h2 style="margin-top: -100px;">About Me 🚀</h2>
 
-Hi, I'm Harry, a junior at the University of Massachusetts Lowell, majoring in Computer Science with a concentration in Data Science and a minor in Math.
+Junior at the University of Massachusetts Lowell studying Computer Science (Data Science concentration) with a minor in Mathematics.
 
-My interests include machine learning, full-stack software development, and building (and using) agentic infrastructure. My current research focuses on evaluating LLMs in the healthcare domain.
+Interested in machine learning, full-stack development, and agentic infrastructure. Currently an AI Engineering Intern at MITRE and an undergraduate researcher evaluating LLM reliability, mathematical reasoning, and multi-agent systems.
+
+Feel free to reach out at [harrybjoshi@gmail.com](mailto:harrybjoshi@gmail.com).
 
 Check out my projects below ⬇️
 
@@ -13,39 +15,58 @@ Check out my projects below ⬇️
 ### AI Engineering Intern @ MITRE
 
 *June 2026 - Present*
-- Built AI decision-support prototypes with synthetic data and iterative experimentation.
-- Developed Python tooling and a reusable runner API for launching and comparing simulations.
-- Stood up a Kubernetes dev environment, streamlined CLI workflows, and built front-end interfaces.
 
-### Multi-Agent LLM Researcher @ University of Massachusetts BioNLP Laboratory
+- Develop AI-enabled decision-support systems using synthetic data and agentic workflows.
+- Engineer reusable Python APIs, simulation tooling, and evaluation pipelines.
+- Build Kubernetes infrastructure and interfaces for technical evaluation and SME collaboration.
+
+### Multi-Agent LLM Researcher @ UMass Lowell BioNLP Laboratory
 
 *February 2026 - Present*
 
-- Evaluating medical LLM reliability across hallucination and reasoning benchmarks.
-- Developing multi-agent systems for comparing open and closed-source models.
-- Building reproducible Python/Bash infrastructure for large-scale evaluations.
+- Evaluate LLM reliability, hallucinations, and multi-agent collaboration in healthcare.
+- Develop multi-agent architectures and large-scale model evaluation pipelines.
+- Co-authored a [research paper](https://arxiv.org/abs/2610.27027) on clinical LLM hallucinations.
 
-### Co-Founder/Director of Tech. @ Artificial Intelligence Multidisciplinary Society (A.I.M), University of Massachusetts Lowell
+### Kennedy College of Science @ UMass Lowell
 
-*April 2026 - Present*
+**LLM Evaluation Undergraduate Researcher | Department of Mathematics and Statistics**
 
-- Managing technical infrastructure, websites, and platforms for interdisciplinary AI initiatives.
-- Leading workshops and responsible AI education through practical demos and resources.
+*October 2026 - Present*
 
-### Applied AI Engineer @ Kennedy College of Sciences, University of Massachusetts Lowell
+- Evaluate LLM mathematical reasoning, self-correction, and source transparency.
+- Build reproducible evaluation and LaTeX reporting pipelines for real analysis and topology.
 
-*December 2025 - May 2026*
+**Applied AI Developer | Department of Chemistry**
 
-- Built a Copilot-powered chemistry tutoring system for course-aligned support.
-- Created OpenAI API preprocessing pipelines for RAG-ready department materials.
-- Added prompt guardrails and chunking rules to reduce leakage and hallucinations.
+*December 2025 - Present*
+
+- Developed a Copilot-powered chemistry tutoring agent.
+- Built Python preprocessing and RAG ingestion pipelines using the OpenAI API.
+- Implemented instructional guardrails to mitigate hallucinations and answer leakage.
 
 ### Coding Instructor @ CodeWiz
 
 *April 2024 - June 2024*
 
-- Taught Python and Java fundamentals, debugging, and project-based programming.
-- Mentored students in computational thinking and readable code.
+- Taught Python, Java, debugging, and project-based programming.
+- Mentored students in computational thinking and software development.
+
+## Leadership
+
+### Co-Founder & Director of Technology @ Artificial Intelligence Multidisciplinary Society (A.I.M.)
+
+*April 2026 - Present*
+
+- Lead technical infrastructure and full-stack [website](https://aimsociety.org) development.
+- Organize interdisciplinary AI workshops, industry panels, and technical initiatives.
+
+### Student Leader @ Massachusetts AI Coalition
+
+*September 2026 - Present*
+
+- Support student engagement and interdisciplinary AI initiatives.
+- Connect students with the broader Massachusetts AI ecosystem.
 
 ## Tech Stack 🧰
 
